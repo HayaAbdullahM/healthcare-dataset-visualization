@@ -1,53 +1,38 @@
-# Healthcare Dataset Visualization Project 📊🏥
+# Healthcare Dataset Visualization
 
-This project focuses on creating a dynamic and interactive dashboard for visualizing healthcare data using Flask, Tailwind CSS for styling, and Chart.js for generating insightful charts. The dataset used in this project is obtained from Kaggle and comprises healthcare-related information.
+An interactive healthcare data dashboard built with Flask, Tailwind CSS and Chart.js.
 
-## Dataset Information 📂
+## Technology stack
 
-The dataset can be found on Kaggle: [Healthcare Dataset](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
+| Layer | Technology |
+| --- | --- |
+| Backend | Python, Flask |
+| Data processing | pandas, NumPy |
+| Interface | Tailwind CSS |
+| Visualization | Chart.js |
 
-## Setup Instructions 🛠️
+## Dataset
 
-1. **Clone the repository:**
+[Healthcare Dataset on Kaggle](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
 
-   ```bash
-   git clone https://github.com/HayaAbdullahM/healthcare-dataset-visualization.git
-   ```
+## Local setup
 
-2. **Install the required dependencies:**
+```bash
+git clone https://github.com/HayaAbdullahM/healthcare-dataset-visualization.git
+cd healthcare-dataset-visualization
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+Inspect the repository for the Flask application entry point before running the dashboard. The earlier instructions referenced run.py, which could not be verified at the repository root.
 
-3. **Run the application:**
+## Scope
 
-   ```bash
-   python run.py
-   ```
+This project demonstrates interactive data visualization. It is not intended for clinical decision-making.
 
-   Access the dashboard at [http://localhost:5000/](http://localhost:5000/).
+## License
 
-## Technologies Used 💻
+[MIT](LICENSE)
 
-- **Flask**: A web framework for Python used to create the backend of the application.
-
-- **Tailwind CSS**: A utility-first CSS framework used for styling the user interface.
-
-- **Chart.js**: A JavaScript library for creating interactive and dynamic charts.
-
-## Contributing Guidelines 🤝
-
-Feel free to contribute to the project by opening issues or submitting pull requests. Please follow the [Contribution Guidelines](CONTRIBUTING.md).
-
-## License 📜
-
-This project is licensed under the [MIT License](LICENSE).
-
-## Acknowledgements 🙏
-
-Special thanks to Kaggle and the dataset contributor for providing the healthcare dataset.
-
----
-
-Happy Data Mining! 🚀📈
+Dataset credit: Kaggle and the original dataset contributor.
